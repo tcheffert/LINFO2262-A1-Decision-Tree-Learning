@@ -1,0 +1,10 @@
+Record: 0.8050 -> {'n_estimators': 200, 'max_depth': None, 'min_samples_split': 5, 'min_samples_leaf': 2, 'min_impurity_decrease': 0.0}
+
+--- PARAMÈTRES POUR INGINIOUS ---
+{'n_estimators': 200, 'max_depth': None, 'min_samples_split': 5, 'min_samples_leaf': 2, 'min_impurity_decrease': 0.0}
+
+
+Record: 0.8050 -> {'n_estimators': 150, 'max_depth': None, 'min_samples_split': 5, 'min_samples_leaf': 2, 'min_impurity_decrease': 0.0}
+
+--- PARAMÈTRES POUR INGINIOUS ---
+{'n_estimators': 150, 'max_depth': None, 'min_samples_split': 5, 'min_samples_leaf': 2, 'min_impurity_decrease': 0.0}

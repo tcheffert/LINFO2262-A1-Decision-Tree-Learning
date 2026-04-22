@@ -1,0 +1,14 @@
+Début de la recherche combinatoire...
+Nouveau record : MedianeGlobale=0.6625, TrainAcc=1.0000, TestAcc=0.6625 avec {'max_depth': None, 'min_impurity_decrease': 0.0, 'min_samples_split': 2, 'min_samples_leaf': 1}
+Nouveau record : MedianeGlobale=0.6875, TrainAcc=0.9797, TestAcc=0.6875 avec {'max_depth': None, 'min_impurity_decrease': 0.0, 'min_samples_split': 2, 'min_samples_leaf': 2}
+Nouveau record : MedianeGlobale=0.7125, TrainAcc=0.8832, TestAcc=0.7125 avec {'max_depth': None, 'min_impurity_decrease': 0.0, 'min_samples_split': 2, 'min_samples_leaf': 10}
+Nouveau record : MedianeGlobale=0.7150, TrainAcc=0.8832, TestAcc=0.7150 avec {'max_depth': None, 'min_impurity_decrease': 0.005, 'min_samples_split': 2, 'min_samples_leaf': 10}
+Nouveau record : MedianeGlobale=0.7175, TrainAcc=0.9492, TestAcc=0.7175 avec {'max_depth': None, 'min_impurity_decrease': 0.01, 'min_samples_split': 10, 'min_samples_leaf': 1}
+Nouveau record : MedianeGlobale=0.7700, TrainAcc=0.8832, TestAcc=0.7700 avec {'max_depth': None, 'min_impurity_decrease': 0.022, 'min_samples_split': 2, 'min_samples_leaf': 1}
+Nouveau record : MedianeGlobale=0.7750, TrainAcc=0.8883, TestAcc=0.7750 avec {'max_depth': 4, 'min_impurity_decrease': 0.0, 'min_samples_split': 2, 'min_samples_leaf': 1}
+
+--- RÉSULTAT FINAL ---
+Meilleure médiane globale : 0.7750
+TrainAcc associée        : 0.8883
+TestAcc associée         : 0.7750
+Paramètres à utiliser    : {'max_depth': 4, 'min_impurity_decrease': 0.0, 'min_samples_split': 2, 'min_samples_leaf': 1}

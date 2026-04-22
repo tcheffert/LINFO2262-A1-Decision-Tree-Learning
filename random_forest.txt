@@ -1,0 +1,12 @@
+--- MEILLEURS PARAMÈTRES TROUVÉS ---
+{'n_estimators': 50, 'max_depth': 8, 'min_samples_split': 2, 'min_samples_leaf': 1, 'min_impurity_decrease': 0}
+Médiane associée : 0.7950
+
+➡️​ Nouveau record : Médiane=0.7975 avec {'n_estimators': 60, 'max_depth': 9, 'min_samples_split': 2, 'min_samples_leaf': 1, 'min_impurity_decrease': 0.0}
+--- MEILLEURS PARAMÈTRES TROUVÉS ---
+{'n_estimators': 60, 'max_depth': 9, 'min_samples_split': 2, 'min_samples_leaf': 1, 'min_impurity_decrease': 0.0}
+Médiane associée : 0.7975
+
+--- MEILLEURS PARAMÈTRES TROUVÉS ---
+{'n_estimators': 60, 'max_depth': 9, 'min_samples_split': 2, 'min_samples_leaf': 1, 'min_impurity_decrease': 0.0005}
+Médiane associée : 0.8000
